@@ -170,6 +170,8 @@ outbound_auth=auth-messagenet
 expiration=600
 retry_interval=60
 forbidden_retry_interval=300
+fatal_retry_interval=60
+auth_rejection_permanent=no
 max_retries=0
 
 [aor-messagenet]
@@ -221,6 +223,8 @@ outbound_auth=auth-messagenet-alt
 expiration=600
 retry_interval=60
 forbidden_retry_interval=300
+fatal_retry_interval=60
+auth_rejection_permanent=no
 max_retries=0
 `
     : ''
